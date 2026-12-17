@@ -28,6 +28,8 @@ prerequisites:
     Requires chromium-bidi (auto-installed via patchright postinstall). Valid system time (NTP) is critical.
 ---
 
+> **MANAGED:** gwyntel/onstarjs2-skill is MANAGED and must be pull requested to make changes or updates. Do not edit in place on an agent host; PR this repo so the distro pin bump updates every agent.
+
 # OnStarJS2 Skill
 
 Control GM vehicles (Chevrolet, GMC, Buick, Cadillac) via the unofficial OnStar API through the `onstarjs2` npm package.
